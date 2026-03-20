@@ -1,0 +1,12 @@
+{
+  "cuit": "30636764155",
+  "pfxPath": "C:\\_TxtSistema\\Certificado_Tutto\\30636764155.pfx",
+  "pfxPassword": " ",
+  "ambiente": "produccion",
+  "tipoComprobante": 995,
+  "puntoEmision": "0014",
+  "puerto": 3001,
+  "logPath": "C:\\_GflowRC\\logs",
+  "tokenCachePath": "C:\\_GflowRC\\wsaa-token.json",
+  "qrImagePath": "C:\\_GflowRC\\CODIGOQR.png"
+}
